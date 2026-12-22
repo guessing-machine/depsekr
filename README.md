@@ -1,1 +1,1 @@
-### Thingking-Machine (depsekr)
+### Guessing-Machine (depsekr)
